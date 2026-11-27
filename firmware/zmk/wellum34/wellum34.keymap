@@ -211,8 +211,8 @@ _ LCTRL      _ Z          _ X          _ C         _ V             ___          
 
         gfn_layer {
             bindings = <
-_ ESC        _ N1         _ N2         _ N3        _ N4            &out OUT_TOG &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_CLR_ALL
-_ LALT       _ N5         _ N6         _ N7        _ N8            ___          ___          ___          ___          ___
+_ ESC        _ N1         _ N2         _ N3        _ N4            ___          ___          ___          ___          ___
+_ LALT       _ N5         _ N6         _ N7        _ N8            &out OUT_TOG &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_CLR_ALL
 _ G          _ J          _ I          _ M         _ T             _ KP_NUM     ___          ___          &sys_reset   &bootloader
                                        _ RET       ______          ______       ______
             >;
@@ -220,7 +220,7 @@ _ G          _ J          _ I          _ M         _ T             _ KP_NUM     
 
         sym_layer {
             bindings = <
-_ N1         _ N2         _ N3         _ N4        _ N5            _ N6         _ N7         _ N8         _ N9         _ N0
+_ LS(N1)     _ LS(N2)     _ LS(N3)     _ LS(N4)    _ LS(N5)        _ LS(N6)     _ LS(N7)     _ LS(N8)     _ LS(N9)     _ LS(N0)
 _ SEMI       _ GRV        _ SQT        _ DQT       _ MINUS         _ PLUS       &cm_sft      &cm_ctrl     &cm_alt      &cm_gui
 _ BSL        ___          _ LS(LBKT)   _ LBKT      _ UNDER         _ EQUAL      _ RBKT       _ LS(RBKT)   _ PIP        _ BSLH
                                        _ NBSP      ______          ______       &mo ALT

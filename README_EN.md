@@ -19,7 +19,9 @@
 
 ## About the Firmware
 
-The firmware/layout is designed for use with [Universal Layout](https://github.com/braindefender/universal-layout) — a system layout for Windows, Linux, and macOS. On the project page, you can find all necessary instructions for installing and modifying this layout.
+The firmware/layout is designed for use with [Universal Layout](https://github.com/braindefender/universal-layout)
+Ortho (Normal) — a system layout for Windows, Linux, and macOS.
+On the project page, you can find all necessary instructions for installing and modifying this layout.
 
 The firmware/layout is based on [callum](https://github.com/callum-oakley/qmk_firmware/tree/master/users/callum).
 
@@ -32,7 +34,8 @@ The `firmware/zmk` version runs on [ZMK](https://zmk.dev/docs) and is intended f
 - Layer Keys: <kbd>SYM</kbd>, <kbd>NAV</kbd>, <kbd>ALT</kbd>, <kbd>CMD</kbd>
 - Language Switch: <kbd>LANG</kbd> on the base layer (or on the <kbd>NAV</kbd> layer for the 34-key version)
 
-> The `LANG` key is essentially a Caps Lock key. In the Universal Layout system layout, Caps Lock switches between internal EN and RU layers. At the same time, no system language/layout switching occurs!
+> The `LANG` key is essentially a Caps Lock key. In the Universal Layout system layout, Caps Lock
+> switches between internal EN and RU layers. At the same time, no system language/layout switching occurs!
 
 ## Layouts
 
@@ -43,7 +46,8 @@ The `firmware/zmk` version runs on [ZMK](https://zmk.dev/docs) and is intended f
 
 ## How One-shot Sticky Modifiers Work
 
-When holding layer keys, pressed modifiers are added to the queue and remain pressed until a non-modifier key or a layer key is pressed.
+When holding layer keys, pressed modifiers are added to the queue
+and remain pressed until a non-modifier key or a layer key is pressed.
 
 For example, to press the Windows <kbd>Gui</kbd> key without any combinations, you need to:
 
@@ -68,7 +72,9 @@ As soon as <kbd>T</kbd> is pressed, the modifier queue will trigger, clear, and 
 
 Moreover, by holding the modifier keys but releasing the layer key, the modifiers will remain held, allowing you to use them in combinations with keys from the other half.
 
-> In the ZMK version, the following is also implemented: upon pressing a modifier key again, it immediately triggers and is not added to the queue. This, for example, allows calling the Start Menu with just NAV+A+A, which turns into LGui.
+> In the ZMK version, the following is also implemented:
+> upon pressing a modifier key again, it immediately triggers and is not added to the queue.
+> This, for example, allows calling the Start Menu with just NAV+A+A, which turns into LGui.
 
 ## How Swapper and Tabber Work
 
@@ -81,8 +87,6 @@ These keys are compatible with the <kbd>Shift</kbd> modifier, which allows inver
 ## How to Install?
 
 Everything depends on your keyboard. If you don't know where to start, study the instruction on [how to adapt the layout to your keyboard?](./guides/guides_en/how-to-adapt-layout-for-my-keyboard.md)
-
-For some keyboards, firmware builds exist (may be added by users via Pull Requests). You can search for your keyboard in the `prebuilts` folder.
 
 - First, you need to install [Universal Layout](https://github.com/braindefender/universal-layout) for your operating system.
 
@@ -99,6 +103,13 @@ To build the firmware, you will need the current version of [QMK](https://github
 To build the firmware, you will need a GitHub account. You can take a repository for your keyboard as a basis or this [repository with a dongle](https://github.com/aroum/zmk-enki42-dongle), and then adapt it by applying the contents of the `firmware/zmk/wellum36` folder (or `wellum34` for the 34-key version).
 
 ## Changelog
+
+v3.2
+- Wellum switched to the Normal variant of Universal Layout (the Inverted variant was used before).
+- Digit row keys in the <kbd>SYM</kbd> layer now send <kbd>Shift</kbd>+digit — all symbols remain in place with respect to the Normal variant.
+- The digit row in the <kbd>GFN</kbd> game layer now types real digits.
+- For ZMK: Bluetooth control keys in the <kbd>GFN</kbd> game layer moved one row lower to avoid misclicks leading to profile changes or clearance.
+- Removed prebuilts
 
 v3.1.1
 - Added English readme and guides.

@@ -66,14 +66,14 @@ KC_LCTL,    KC_Z,       KC_X,       KC_C,       KC_V,             ___,        __
     ),
 
     [_GFN] = LAYOUT_split_3x5_3(
-KC_5,       KC_1,       KC_2,       KC_3,       KC_4,             KC_NUM,     ___,        ___,        ___,        ___,
+KC_5,       KC_1,       KC_2,       KC_3,       KC_4,             ___,        ___,        ___,        ___,        ___,
 KC_0,       KC_6,       KC_7,       KC_8,       KC_9,             ___,        ___,        ___,        ___,        ___,
-KC_G,       KC_J,       KC_I,       KC_M,       KC_T,             ___,        ___,        ___,        QK_RBT,     QK_BOOT,
+KC_G,       KC_J,       KC_I,       KC_M,       KC_T,             KC_NUM,     ___,        ___,        QK_RBT,     QK_BOOT,
                         KC_ESC,     KC_ENT,     _______,          _______,    _______,    _______
     ),
 
     [_SYM] = LAYOUT_split_3x5_3(
-KC_1,       KC_2,       KC_3,       KC_4,       KC_5,             KC_6,       KC_7,       KC_8,       KC_9,       KC_0,
+S(KC_1),    S(KC_2),    S(KC_3),    S(KC_4),    S(KC_5),          S(KC_6),    S(KC_7),    S(KC_8),    S(KC_9),    S(KC_0),
 KC_SCLN,    GRV,        KC_GRV,     QUOT,       KC_MINS,          KC_PLUS,    OS_SHFT,    OS_CTRL,    OS_ALT,     OS_CMD,
 BSL,        DPIPE,      SCLN,       KC_LBRC,    KC_UNDS,          KC_EQL,     KC_RBRC,    CLN,        PIPE,       KC_BSLS,
                         _______,    _______,    _______,          _______,    _______,    _______
